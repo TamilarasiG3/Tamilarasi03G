@@ -1,26 +1,28 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:000000,40:111827,75:075985,100:000000&text=TG%20DEVELOPER&fontSize=75&fontColor=FFFFFF&fontAlignY=40&desc=BEYOND%20THE%20ORDINARY&descSize=18&descAlignY=60&animation=fadeIn"/>
+<!-- GALAXY OPENING -->
+
+<img width="100%" height="250" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,20:020617,50:082F49,80:0C4A6E,100:000000&height=250&section=header&text=TG%20DEVELOPER&fontSize=75&fontColor=FFFFFF&fontAlignY=40&desc=BEYOND%20THE%20ORDINARY&descSize=18&descAlignY=60&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=23&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=850&height=55&lines=HELLO%2C+I'M+TAMILARASI+G;COMPUTER+SCIENCE+ENGINEER;JAVA+%7C+SPRING+BOOT+%7C+PYTHON;EXPLORING+THE+WORLD+OF+TECHNOLOGY;CREATING+MY+OWN+DIGITAL+UNIVERSE"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=22&duration=2000&pause=700&color=38BDF8&center=true&vCenter=true&width=800&lines=WELCOME+TO+MY+DIGITAL+UNIVERSE;HELLO%2C+I'M+TAMILARASI+G;COMPUTER+SCIENCE+ENGINEER;JAVA+%7C+SPRING+BOOT+%7C+PYTHON;EXPLORING+THE+FUTURE+OF+TECHNOLOGY"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/CREATIVITY-∞-38BDF8?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/MINDSET-INNOVATION-FFFFFF?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/JOURNEY-2024--2028-0EA5E9?style=for-the-badge&labelColor=050505"/>
+<img src="https://img.shields.io/badge/◈_MISSION-EXPLORE-0284C7?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/◈_MINDSET-INNOVATE-FFFFFF?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/◈_VISION-CREATE-0EA5E9?style=for-the-badge&labelColor=020617"/>
 
 <br/><br/>
 
 <a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/✦_ENTER_MY_DIGITAL_UNIVERSE-0284C7?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/ENTER_MY_DIGITAL_UNIVERSE-0284C7?style=for-the-badge&logo=rocket&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=TamilarasiG3&style=for-the-badge&color=0284C7&label=PROFILE+EXPLORERS"/>
+<img src="https://komarev.com/ghpvc/?username=TamilarasiG3&style=for-the-badge&color=0284C7&label=SPACE+VISITORS"/>
 
 </div>
 
@@ -28,31 +30,34 @@
 
 <div align="center">
 
-# ◈ WHO AM I? ◈
+# 🌌 TRANSMISSION RECEIVED
 
-### Not just learning technology. Exploring what's possible with it.
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Initializing+developer+profile...;Loading+curiosity...;Loading+creativity...;Welcome+aboard%2C+explorer."/>
 
 </div>
+
+## 👩‍🚀 ABOUT THE EXPLORER
 
 <table>
 <tr>
 <td width="65%" valign="middle">
 
-### 👋 Hello, I'm Tamilarasi!
+### Hello, I'm Tamilarasi G!
 
-I'm a Computer Science Engineering student with an interest in software engineering, backend development, data science and emerging technologies.
+A Computer Science Engineering student passionate about technology, software development and building meaningful digital experiences.
 
-I enjoy understanding how technology works, solving problems and transforming ideas into meaningful digital experiences.
+I enjoy exploring how things work behind the scenes, solving technical problems and turning ideas into practical solutions.
 
-I believe that every line of code is an opportunity to create something better.
+My journey is driven by curiosity, experimentation and the desire to create something valuable.
 
-**Currently exploring:**
+**My current exploration:**
 
-- ⚡ Java & Spring Boot
-- 🧠 Data Science & Machine Learning
-- 🔐 Backend Engineering & REST APIs
+- ☕ Java Programming
+- ⚙️ Spring Boot & Backend Engineering
+- 🐍 Python Programming
+- 📊 Data Science & Analytics
 - 🗄️ Database Management
-- 🚀 Software Development
+- 🧠 Problem Solving
 
 </td>
 <td width="35%" align="center">
@@ -61,7 +66,7 @@ I believe that every line of code is an opportunity to create something better.
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20EVOLVING-38BDF8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ALWAYS-EXPLORING-38BDF8?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -71,82 +76,81 @@ I believe that every line of code is an opportunity to create something better.
 
 <div align="center">
 
-# ◈ MY DIGITAL IDENTITY ◈
+# 🪐 MY DIGITAL UNIVERSE
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=1800&pause=600&color=38BDF8&center=true&vCenter=true&width=700&lines=Engineer+by+Education;Developer+by+Passion;Entrepreneurial+Mindset;Curiosity+Without+Limits"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=18&duration=2200&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Think+Beyond+Limits;Create+Without+Fear;Learn+Without+Limits;Build+Something+Meaningful"/>
 
-<br/>
+</div>
 
 <table>
 <tr>
 <td align="center" width="25%">
 
-🌌
+🌠
 
-**DREAM**
+### VISION
 
-Build meaningful technology
+Think beyond conventional boundaries.
 
 </td>
 <td align="center" width="25%">
 
-⚙️
+⚡
 
-**CREATE**
+### CREATIVITY
 
-Turn ideas into reality
+Transform ideas into possibilities.
 
 </td>
 <td align="center" width="25%">
 
 🧠
 
-**EXPLORE**
+### CURIOSITY
 
-Never stop learning
+Explore and understand technology.
 
 </td>
 <td align="center" width="25%">
 
 🚀
 
-**EVOLVE**
+### GROWTH
 
-Become better every day
+Keep learning and evolving.
 
 </td>
 </tr>
 </table>
 
-</div>
-
 ---
 
 <div align="center">
 
-# ◈ TECHNOLOGY CONSTELLATION ◈
+# ⚙️ TECHNOLOGY CONSTELLATION
 
-### Languages
+### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark"/>
 
-### Backend & Frameworks
+### Backend Engineering
 
 <img src="https://skillicons.dev/icons?i=spring,maven&theme=dark"/>
 
-### Databases
+### Database Universe
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark"/>
 
-### Tools & Environment
+### Developer Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/JAVA-DEVELOPMENT-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/BACKEND-ENGINEERING-0EA5E9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DATA-SCIENCE-16A34A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
 </div>
 
@@ -154,7 +158,7 @@ Become better every day
 
 <div align="center">
 
-# ◈ MY JOURNEY ◈
+# 🎓 EDUCATION & JOURNEY
 
 </div>
 
@@ -164,14 +168,16 @@ Become better every day
 
 🎓
 
-**2024**
+**2024–2028**
 
 </td>
 <td width="80%">
 
-### The Beginning
+### B.E. Computer Science & Engineering
 
-Started B.E. Computer Science & Engineering at KCG College of Technology.
+**KCG College of Technology**
+
+Building a foundation in computer science, programming and software engineering.
 
 </td>
 </tr>
@@ -181,14 +187,16 @@ Started B.E. Computer Science & Engineering at KCG College of Technology.
 
 📊
 
-**2025–2026**
+**2025**
 
 </td>
 <td>
 
-### Exploring Data & Technology
+### Python Internship
 
-Developed knowledge in Python, SQL, Data Analytics and practical data science applications.
+**Big Bucks Innovation**
+
+Completed a one-month Python internship.
 
 </td>
 </tr>
@@ -196,39 +204,61 @@ Developed knowledge in Python, SQL, Data Analytics and practical data science ap
 <tr>
 <td align="center">
 
-💻
+🧠
+
+**2026**
+
+</td>
+<td>
+
+### Data Science Internship
+
+**Big Bucks Innovation**
+
+Worked on retail inventory analysis using Python, data preprocessing, exploratory data analysis and Power BI.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+🚀
 
 **2026–2028**
 
 </td>
 <td>
 
-### Engineering & Building
+### Continuous Learning
 
-Focusing on Java, Spring Boot, backend development, software engineering and continuous learning.
+Exploring backend engineering, software development, data science and emerging technologies.
 
 </td>
 </tr>
-
 </table>
 
 ---
 
 <div align="center">
 
-# ◈ GITHUB ACTIVITY ◈
+# 🏆 CERTIFICATIONS & ACHIEVEMENTS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TamilarasiG3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8"/>
+<img src="https://img.shields.io/badge/NPTEL-JOY%20OF%20COMPUTING%20USING%20PYTHON-0EA5E9?style=for-the-badge"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TamilarasiG3&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8"/>
+<img src="https://img.shields.io/badge/HACKERRANK-SQL%20BASIC-16A34A?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/HACKERRANK-PYTHON-16A34A?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/AWS-VIRTUAL%20EXPERIENCE-FF9900?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/COURSERA-EXCEL%20DATA%20ANALYSIS-0056D2?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/LINKEDIN%20LEARNING-CAREER%20SKILLS-0A66C2?style=for-the-badge"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=TamilarasiG3&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=0EA5E9"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TamilarasiG3&bg_color=020617&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20UNIVERSE"/>
+🏆 **2nd Prize — Business Auction Competition**
 
 </div>
 
@@ -236,28 +266,52 @@ Focusing on Java, Spring Boot, backend development, software engineering and con
 
 <div align="center">
 
-# ◈ BEYOND THE CODE ◈
+# 📡 GITHUB TELEMETRY
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=20&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Think+Different.;Build+Fearlessly.;Explore+Relentlessly.;Create+Your+Own+Future."/>
+### Live Development Statistics
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TamilarasiG3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TamilarasiG3&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=TamilarasiG3&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TamilarasiG3&bg_color=020617&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=MISSION%20ACTIVITY"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# 🌍 ESTABLISH CONNECTION
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=17&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Every+connection+starts+with+a+conversation;Let's+connect+and+create+something+great"/>
 
 <br/><br/>
 
 <a href="https://github.com/TamilarasiG3">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### ✦ THE UNIVERSE IS FULL OF POSSIBILITIES. KEEP EXPLORING. ✦
+### ✦ THE JOURNEY NEVER ENDS. THE UNIVERSE NEVER STOPS EXPANDING. ✦
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:075985,100:000000&height=180&section=footer&animation=fadeIn"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=MISSION+CONTINUES...;NEXT+DESTINATION%3A+THE+FUTURE."/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:082F49,60:075985,100:000000&height=200&section=footer&animation=fadeIn"/>
 
 </div>
