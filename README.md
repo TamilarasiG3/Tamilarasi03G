@@ -92,39 +92,6 @@ CGPA: 8.3 / 10
 
 ---
 
-## 💼 EXPERIENCE
-
-<table>
-<tr>
-<td>🐍</td>
-<td>
-
-**Python Intern — Big Bucks Innovation**
-
-June 2025 · 1 Month
-
-Completed a Python internship focused on programming fundamentals.
-
-</td>
-</tr>
-
-<tr>
-<td>📊</td>
-<td>
-
-**Data Science Intern — Big Bucks Innovation**
-
-July 2026 · 1 Month
-
-Worked on retail inventory analysis using Python, data preprocessing, exploratory data analysis and Power BI.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
 
 ## 🏆 CERTIFICATIONS & ACHIEVEMENTS
 
