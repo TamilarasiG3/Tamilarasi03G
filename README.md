@@ -1,5 +1,4 @@
 <div align="center">
-  tg-developer-portfolio.vercel.app
 
 <!-- ANIMATED GALAXY HEADER -->
 <img width="100%" height="250"
@@ -25,6 +24,9 @@ src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:020617,
 <div align="center">
 
 ## 🌌 WELCOME TO MY DIGITAL UNIVERSE
+<a href="https://tg-developer-portfolio.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/🚀_VISIT_MY_PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 <img width="90%" src="https://media.giphy.com/media/3o7abB06u9bNzA8lu8/giphy.gif"/>
 
