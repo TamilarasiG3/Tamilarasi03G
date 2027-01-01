@@ -68,9 +68,6 @@ Hi! I'm **Tamilarasi G**, a Computer Science Engineering student interested in b
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark"/>
-### 🔭 Developer & Data Tools
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark"/>
