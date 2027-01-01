@@ -69,6 +69,23 @@ Hi! I'm **Tamilarasi G**, a Computer Science Engineering student interested in b
 ### Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark"/>
+### 🔭 Developer & Data Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark"/>
+
+<br/><br/>
+
+<a href="https://colab.research.google.com/">
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
+</a>
+
+<a href="https://powerbi.microsoft.com/">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+</a>
+
+</div>
 
 </div>
 
