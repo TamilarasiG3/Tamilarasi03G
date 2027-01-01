@@ -56,7 +56,7 @@ Hi! I'm **Tamilarasi G**, a Computer Science Engineering student interested in b
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,python,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,python,c&theme=dark"/>
 
 ### Backend Development
 
